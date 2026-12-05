@@ -32,12 +32,14 @@
 
 ### 🛠️ Languages and Tools:
 <p align="left">
-  <img src="https://wikimedia.org" alt="Power BI" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="SQL Server" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="MySQL" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="Python" width="40" height="40" />
-  <img src="https://wikimedia.org" alt="Excel" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="Git" width="40" height="40" />
+  <img src="https://shields.io" alt="Power BI" />
+  <img src="https://shields.io" alt="Excel" />
+  <img src="https://shields.io" alt="SQL Server" />
+</p>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" />
+  </a>
 </p>
 
 ---
