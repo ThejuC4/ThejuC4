@@ -14,7 +14,7 @@
 - 🔭 I’m currently working on **Interactive Power BI Dashboards & SQL Data Exploration Projects**
 - 🌱 I’m currently learning **Advanced DAX, Power Query, and Python for Data Analysis**
 - 💬 Ask me about **Power BI, SQL Server (T-SQL), Data Cleaning, and Data Visualization**
-- 📫 How to reach me: **your.email@example.com**
+- 📫 How to reach me: **thejucajith@gmail.com**
 
 ---
 
