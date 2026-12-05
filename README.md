@@ -37,7 +37,7 @@
   <img src="https://shields.io" alt="MySQL" />
   <img src="https://shields.io" alt="Python" />
   <img src="https://shields.io" alt="Excel" />
-  <img src="https://shields.io" alt="Git" />
+  <img src="https://www.github.com" alt="Git" />
 </p>
 
 ---
