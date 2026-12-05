@@ -34,7 +34,7 @@ I'm a passionate Systems and Business Analytics with experience in Data Analytic
 
 ### [Project 1 Title](project_1_link)
 
-![Project 1 Screenshot](project_1_screenshot_url)
+![Project 1 Screenshot](<img width="1357" height="802" alt="image" src="https://github.com/user-attachments/assets/7a0a6709-5c67-4fbf-8440-4e72868ebcc7" />)
 
 **[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
 
