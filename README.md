@@ -44,13 +44,9 @@ I'm a passionate Systems and Business Analytics with experience in Data Analytic
 
 ## Get in Touch 📬
 
-- **[Personal Website / Blog]**(your_website_or_blog_link)
-- **[LinkedIn]**(your_linkedin_profile_link)
-- **[Twitter]**(your_twitter_profile_link)
+- **[thejuca]**(your_website_or_blog_link)
+- **[LinkedIn]**(https://www.linkedin.com/in/theju-ca)
 
 
 </p>
 </details> 
-
-![Copy gif](https://media.giphy.com/media/SA5uw3Td33qF4FGIlY/giphy.gif)
-## 👉🏽 Click the copy icon in the upper right hand corner below to copy the template:
