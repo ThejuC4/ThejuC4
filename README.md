@@ -6,7 +6,7 @@
 
 I'm a passionate Systems and Business Analytics with experience in Data Analytics and Dashboards. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
 
-- 🌱 Currently learning: Python, SQL, Power BI, Dashboard Creation, PostgreSQL
+- 🌱 Currently learning: Python, SQL, PostgreSQL, Fast API, Docker, MongoDB
 - 🔭 Working on: Dashboard projects for NHS
 - 🌍 Languages: Python, HTML, CSS, JavaScript
 - 📫 How to reach me: **thejucajith@gmail.com**
