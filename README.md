@@ -37,7 +37,13 @@
   <img src="https://shields.io" alt="MySQL" />
   <img src="https://shields.io" alt="Python" />
   <img src="https://shields.io" alt="Excel" />
-  <img src="https://www.github.com" alt="Git" />
+  <img src="https://shields.io" alt="Git" />
+</p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" alt="Tech Icons" />
+  </a>
 </p>
 
 ---
