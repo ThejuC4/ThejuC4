@@ -1,7 +1,5 @@
 # Hi there, I'm Theju Cherumannel Ajith! 👋
 
-![Banner Image](your_banner_image_url_here)
-
 ## About Me 🚀
 
 I'm a passionate Systems and Business Analytics with experience in Data Analytics and Dashboards. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
