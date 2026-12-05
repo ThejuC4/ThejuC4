@@ -36,11 +36,11 @@ I'm a passionate Systems and Business Analytics with experience in Data Analytic
 
 **Data Professional Survey Breakdown** is a **Power BI Dashboard** built with **Power BI and Microsoft Excel**. This project demonstrates my ability to **clean complex datasets and bild dashboards**. You can check out the repository [here](project_1_repository_link).
 
-### [Project 2 Title](project_2_link)
+### Covid-19 Exploratory Dataset
 
 ![Project 2 Screenshot](project_2_screenshot_url)
 
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
+**Covid-19 Exploratory Dataset** is an **Healthcare dataset** queried using **SQL**. This project showcases my skills in **SQL, Regression Analysis, and other different types of analysis**. You can check out the repository [here](project_2_repository_link).
 
 ## Get in Touch 📬
 
