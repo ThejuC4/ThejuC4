@@ -33,13 +33,11 @@
 ### 🛠️ Languages and Tools:
 <p align="left">
   <img src="https://shields.io" alt="Power BI" />
-  <img src="https://shields.io" alt="Excel" />
   <img src="https://shields.io" alt="SQL Server" />
-</p>
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" />
-  </a>
+  <img src="https://shields.io" alt="MySQL" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="Excel" />
+  <img src="https://shields.io" alt="Git" />
 </p>
 
 ---
