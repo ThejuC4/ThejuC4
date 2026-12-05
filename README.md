@@ -30,7 +30,7 @@ I'm a passionate Systems and Business Analytics with experience in Data Analytic
 
 ## Featured Projects 💻
 
-### [Project 1 Title](project_1_link)
+### Data Professional Survey Breakdown
 
 ![Project 1 Screenshot](<img width="1357" height="802" alt="image" src="https://github.com/user-attachments/assets/7a0a6709-5c67-4fbf-8440-4e72868ebcc7" />)
 
