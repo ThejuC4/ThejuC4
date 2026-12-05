@@ -44,8 +44,8 @@ I'm a passionate Systems and Business Analytics with experience in Data Analytic
 
 ## Get in Touch 📬
 
-- **[thejuca]**(your_website_or_blog_link)
-- **[LinkedIn]**(https://www.linkedin.com/in/theju-ca)
+- **Email:** thejucajith@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/theju-ca
 
 
 </p>
