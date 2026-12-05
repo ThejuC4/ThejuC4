@@ -1,16 +1,16 @@
-# Hi there, I'm [Your Name]! 👋
+# Hi there, I'm Theju Cherumannel Ajith! 👋
 
 ![Banner Image](your_banner_image_url_here)
 
 ## About Me 🚀
 
-I'm a passionate **[Your Job Title / Developer Role]** with experience in **[technologies you're proficient in]**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+I'm a passionate Systems and Business Analytics with experience in Data Analytics and Dashboards. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
 
-- 🌱 Currently learning: **[new technologies or skills you're currently learning]**
-- 🔭 Working on: **[current projects or side-projects]**
-- 🌍 Languages: **[programming languages and human languages you speak]**
-- 📫 How to reach me: **[your email address or other contact information]**
-- ⚡ Fun fact: **[a fun fact about yourself]**
+- 🌱 Currently learning: Python, SQL, Power BI, Dashboard Creation, PostgreSQL
+- 🔭 Working on: Dashboard projects for NHS
+- 🌍 Languages: Python, HTML, CSS, JavaScript
+- 📫 How to reach me: **thejucajith@gmail.com**
+- ⚡ Fun fact: **I am 6 foot 4!**
 
 ## My Skills 🧠
 
