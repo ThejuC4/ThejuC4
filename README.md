@@ -30,6 +30,12 @@ I'm a passionate Systems and Business Analytics with experience in Data Analytic
 
 ## Featured Projects 💻
 
+### Flask CRUD API with Python
+
+![Project 1 Screenshot](<img width="1357" height="802" alt="image" src="https://github.com/user-attachments/assets/7a0a6709-5c67-4fbf-8440-4e72868ebcc7" />)
+
+**Flask Live CRUD API** is a containerized **REST API** built with **Python Flask, PostgreSQL, and Docker**. This project demonstrates my ability to build scalable backend services, orchestrate multi-container environments with Docker Compose, and persist relational data. You can check out the repository here: https://github.com/ThejuC4/flask-live-crud [here](project_1_repository_link).
+
 ### Data Professional Survey Breakdown
 
 ![Project 1 Screenshot](<img width="1357" height="802" alt="image" src="https://github.com/user-attachments/assets/7a0a6709-5c67-4fbf-8440-4e72868ebcc7" />)
