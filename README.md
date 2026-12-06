@@ -8,7 +8,6 @@ I'm a passionate Systems and Business Analytics with experience in Data Analytic
 - 🔭 Working on: Dashboard projects for NHS
 - 🌍 Languages: Python, HTML, CSS, JavaScript
 - 📫 How to reach me: **thejucajith@gmail.com**
-- ⚡ Fun fact: **I am 6 foot 4!**
 
 ## My Skills 🧠
 
